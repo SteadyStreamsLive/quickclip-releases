@@ -2,7 +2,7 @@
 # One line per license key. To switch a key off, delete its line and click Commit changes.
 # The key numbers (K01, K02 ...) match the QuickClip License Keys sheet. Do not edit the long codes.
 
-K01 44327ce893f27bcc66624eef4a6f017e17a02aaa5e628dedc6301f7b88ddf2cb
+# K01 44327ce893f27bcc66624eef4a6f017e17a02aaa5e628dedc6301f7b88ddf2cb
 K02 cac9102108a043a3794e357d7f3a5634d523f27e7cb6bf35ab919f120b7e8f62
 K03 4e07d7e499b896aee50042c3372c7dc179e45213accbb4761100c02f403c59bd
 K04 dbdbf23d42a19ec5a319545ba0809ac94ae9ca30a3cbdcdee39ae0047f92db59
